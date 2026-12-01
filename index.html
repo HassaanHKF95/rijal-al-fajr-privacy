@@ -4,66 +4,332 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Rijal al-Fajr: Wudu Alarm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 760px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.65;
-      color: #1e293b;
-      background-color: #f8fafc;
+    :root {
+      --bg-midnight: #0B132B;
+      --bg-card: rgba(22, 33, 62, 0.85);
+      --border-gold: rgba(245, 183, 49, 0.28);
+      --gold: #F5B731;
+      --amber: #FF7B54;
+      --teal: #10B981;
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
     }
-    h1 { color: #0b132b; border-bottom: 2px solid #f5b731; padding-bottom: 10px; }
-    h2 { color: #16213e; margin-top: 28px; }
-    .meta { color: #64748b; font-size: 0.95rem; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-midnight);
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(245, 183, 49, 0.14) 0%, transparent 52%),
+        radial-gradient(circle at 50% 100%, rgba(255, 123, 84, 0.16) 0%, transparent 55%),
+        linear-gradient(180deg, #0B132B 0%, #101B3B 60%, #1A233A 100%);
+      background-attachment: fixed;
+      color: var(--text-primary);
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 40px 18px 64px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    /* Hero Header */
+    .hero {
+      text-align: center;
+      padding: 36px 24px 32px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 24px;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), 0 0 32px rgba(245, 183, 49, 0.08);
+      margin-bottom: 24px;
+    }
+
+    .app-icon-badge {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 16px;
+      border-radius: 22px;
+      background: linear-gradient(160deg, #131F42 0%, #0B132B 70%, #3A291C 100%);
+      border: 1.5px solid rgba(245, 183, 49, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 28px rgba(245, 183, 49, 0.22);
+    }
+
+    .arabic-title {
+      font-family: 'Amiri', serif;
+      font-size: 1.9rem;
+      color: var(--gold);
+      line-height: 1.2;
+      margin-bottom: 4px;
+      text-shadow: 0 0 18px rgba(245, 183, 49, 0.35);
+    }
+
+    h1 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .badge-pill {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(245, 183, 49, 0.12);
+      border: 1px solid rgba(245, 183, 49, 0.35);
+      color: var(--gold);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* Policy Sections */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 20px;
+      padding: 26px 28px;
+      margin-bottom: 18px;
+      backdrop-filter: blur(12px);
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--gold);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 span.num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: rgba(245, 183, 49, 0.15);
+      border: 1px solid rgba(245, 183, 49, 0.4);
+      color: var(--gold);
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    p {
+      color: #CBD5E1;
+      font-size: 0.97rem;
+      margin-bottom: 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 8px;
+    }
+
+    li {
+      position: relative;
+      padding-left: 22px;
+      margin-bottom: 14px;
+      color: #CBD5E1;
+      font-size: 0.96rem;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    li::before {
+      content: "✦";
+      position: absolute;
+      left: 0;
+      top: 1px;
+      color: var(--gold);
+      font-size: 0.85rem;
+    }
+
+    strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.82rem;
+      background: rgba(11, 19, 43, 0.8);
+      border: 1px solid rgba(245, 183, 49, 0.25);
+      color: var(--gold);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    .highlight-box {
+      background: rgba(16, 185, 129, 0.09);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      border-radius: 14px;
+      padding: 14px 16px;
+      color: #D1FAE5;
+      font-size: 0.94rem;
+      margin-top: 8px;
+    }
+
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #F5B731 0%, #E09F1F 100%);
+      color: #0B132B;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.95rem;
+      box-shadow: 0 6px 20px rgba(245, 183, 49, 0.28);
+      transition: transform 0.15s ease;
+    }
+
+    .contact-link:hover {
+      transform: translateY(-1px);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy for Rijal al-Fajr: Wudu Alarm</h1>
-  <p class="meta"><strong>Effective Date:</strong> December 2, 2026</p>
+  <div class="container">
+    <!-- Hero Header with App Emblem -->
+    <header class="hero">
+      <div class="app-icon-badge" aria-hidden="true">
+        <svg width="54" height="54" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="goldGrad" x1="18" y1="16" x2="105" y2="104" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFE082" />
+              <stop offset="50%" stop-color="#F5B731" />
+              <stop offset="100%" stop-color="#D98A1C" />
+            </linearGradient>
+          </defs>
+          <!-- Crescent Moon -->
+          <path d="M62 16C37.7 16 18 35.7 18 60C18 84.3 37.7 104 62 104C76.2 104 88.8 97.3 96.8 86.8C91.9 89.5 86.2 91 80.2 91C60.9 91 45.2 75.3 45.2 56C45.2 39.8 56.2 26.2 71.2 22.2C68.3 18.4 65.2 16 62 16Z" fill="url(#goldGrad)" />
+          <!-- 8-Pointed Dawn Star -->
+          <path d="M86 34L89.5 43.5L99 40L95.5 49.5L105 53L95.5 56.5L99 66L89.5 62.5L86 72L82.5 62.5L73 66L76.5 56.5L67 53L76.5 49.5L73 40L82.5 43.5Z" fill="url(#goldGrad)" />
+        </svg>
+      </div>
+      <div class="arabic-title" lang="ar">رِجَالُ الْفَجْر</div>
+      <h1>Privacy Policy — Rijal al-Fajr: Wudu Alarm</h1>
+      <p class="subtitle">Offline-First Dawn Challenge & Anti-Snooze Fajr Alarm</p>
+      <div class="badge-pill">Effective Date: December 2, 2026</div>
+    </header>
 
-  <p>
-    <strong>Rijal al-Fajr: Wudu Alarm</strong> ("we", "our", or "the App") is an offline-first prayer alarm application. We respect your privacy and are committed to protecting your personal data. This Privacy Policy explains how device permissions and information are handled when you use the App.
-  </p>
+    <!-- Intro -->
+    <section class="card">
+      <p>
+        <strong>Rijal al-Fajr: Wudu Alarm</strong> ("we", "our", or "the App") is built with privacy at its core. This Privacy Policy explains how device permissions and local app data are handled when you use the App.
+      </p>
+      <div class="highlight-box">
+        <strong>100% On-Device Processing:</strong> We do not collect, transmit, store, or sell any personal data on external servers. All Fajr calculations, alarm schedules, camera checks, voice recordings, and streak logs remain strictly on your Android device.
+      </div>
+    </section>
 
-  <h2>1. Information We Collect & How It Is Processed</h2>
-  <p>
-    <strong>We do not collect, transmit, store, or sell any personal data on external servers.</strong> All calculations, alarm schedules, streak records, and sensor checks happen locally on your Android device.
-  </p>
+    <!-- Section 1 -->
+    <section class="card">
+      <h2><span class="num">1</span> Device Permissions & How They Are Used</h2>
+      <ul>
+        <li>
+          <strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used strictly during the wake-up alarm challenge to detect a bathroom sink or washbasin using on-device machine learning (Google ML Kit). Live camera frames are analyzed locally in real time and are never recorded, saved to storage, or uploaded anywhere.
+        </li>
+        <li>
+          <strong>Microphone / Audio Recording (<code>android.permission.RECORD_AUDIO</code>):</strong> Optional permission requested only if you choose to record a custom wake-up voice note. Recordings are stored privately inside your device's internal app storage and are never shared off your device.
+        </li>
+        <li>
+          <strong>Location (<code>android.permission.ACCESS_COARSE_LOCATION</code>):</strong> Optional permission used locally on your device to calculate accurate daily Fajr prayer times for your city. You may also select your city manually from the offline list without granting location access.
+        </li>
+        <li>
+          <strong>Exact Alarms, Full-Screen Alerts & Notifications:</strong> Used to trigger reliable Fajr wake-up alarms over the lock screen and play your selected Adhan, Quran recitation, or custom wake-up audio.
+        </li>
+      </ul>
+    </section>
 
-  <h2>2. Device Permissions & Sensitive Data</h2>
-  <ul>
-    <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used strictly during the wake-up alarm mission to verify a bathroom sink or washbasin via on-device machine learning (Google ML Kit). Camera frames are processed locally in real time and are never saved, uploaded, or shared.</li>
-    <li><strong>Microphone / Audio Recording (<code>android.permission.RECORD_AUDIO</code>):</strong> Used only if you choose to record a custom wake-up voice note. Recordings are stored privately in your device's local app storage and are never transmitted off your device.</li>
-    <li><strong>Location (<code>android.permission.ACCESS_COARSE_LOCATION</code>):</strong> Used locally on your device to calculate accurate daily Fajr prayer times for your city. You may alternatively select a city manually without granting location access.</li>
-    <li><strong>Alarms, Notifications & Foreground Service:</strong> Used to schedule exact Fajr wake-up alarms and display full-screen alarm alerts reliably.</li>
-  </ul>
+    <!-- Section 2 -->
+    <section class="card">
+      <h2><span class="num">2</span> Local Storage & Data Control</h2>
+      <p>
+        Your 40-day challenge streak history, alarm preferences, city selection, and optional custom voice recording are saved locally on your phone using Android Room and Jetpack DataStore.
+      </p>
+      <p>
+        You have complete control over your data and can permanently erase everything at any time by clearing the App's storage in your Android device settings or uninstalling the App.
+      </p>
+    </section>
 
-  <h2>3. Local Storage & Data Retention</h2>
-  <p>
-    Your 40-day streak history, alarm settings, and optional custom voice recording are stored solely on your device using Android Room and DataStore. You can delete all app data at any time by clearing the App's storage in your Android settings or uninstalling the App.
-  </p>
+    <!-- Section 3 -->
+    <section class="card">
+      <h2><span class="num">3</span> Third-Party Services & Data Sharing</h2>
+      <p>
+        We do not sell, rent, or share user information with third parties. The App operates offline and uses Google ML Kit's bundled on-device vision model without sending images or personal identifiers to any cloud service.
+      </p>
+    </section>
 
-  <h2>4. Third-Party Services & Data Sharing</h2>
-  <p>
-    We do not share, sell, or rent user data to third parties. The App operates offline and uses on-device Google ML Kit vision models without sending images to the cloud.
-  </p>
+    <!-- Section 4 -->
+    <section class="card">
+      <h2><span class="num">4</span> Children's Privacy</h2>
+      <p>
+        The App does not knowingly collect any personal information from children under the age of 13.
+      </p>
+    </section>
 
-  <h2>5. Children's Privacy</h2>
-  <p>
-    The App does not knowingly collect any personal information from children under the age of 13.
-  </p>
+    <!-- Section 5 -->
+    <section class="card">
+      <h2><span class="num">5</span> Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy if new features are added to the App. Any updates will be published on this page with an updated effective date.
+      </p>
+    </section>
 
-  <h2>6. Changes to This Privacy Policy</h2>
-  <p>
-    We may update this Privacy Policy from time to time. Any updates will be posted on this page with a revised effective date.
-  </p>
+    <!-- Section 6 -->
+    <section class="card">
+      <h2><span class="num">6</span> Contact Developer</h2>
+      <p>
+        If you have any questions, feedback, or privacy inquiries regarding <strong>Rijal al-Fajr: Wudu Alarm</strong>, please reach out directly:
+      </p>
+      <a class="contact-link" href="mailto:hassan.developer666@gmail.com">
+        ✉ hassan.developer666@gmail.com
+      </a>
+    </section>
 
-  <h2>7. Contact Us</h2>
-  <p>
-    If you have any questions about this Privacy Policy, please contact us at:<br />
-    <strong>Email:</strong> your-email@gmail.com
-  </p>
+    <footer>
+      © 2026 Rijal al-Fajr: Wudu Alarm • All Rights Reserved
+    </footer>
+  </div>
 </body>
 </html>
